@@ -1,0 +1,38 @@
+[
+  {
+    "egg": "assets/eggs/eggWater.gif",
+    "tamagochi": "assets/animals/livingWater/livingWater.gif",
+    "frames": null,
+    "className": "livingWater",
+    "element": "water"
+  },
+  {
+    "egg": "assets/eggs/eggFire.gif",
+    "tamagochi": "assets/animals/salamander/salamander.gif",
+    "frames": null,
+    "className": "salamander",
+    "element": "fire"
+  },
+  {
+    "egg": "assets/eggs/eggEarth.gif",
+    "tamagochi": "assets/animals/earthMonkey/eartMonkeyOne.png",
+    "frames": [
+      "assets/animals/earthMonkey/eartMonkeyOne.png",
+      "assets/animals/earthMonkey/earthMonkeyTwo.png"
+    ],
+    "className": "earthMonkey",
+    "element": "earth"
+  },
+  {
+    "egg": "assets/eggs/eggAir.gif",
+    "tamagochi": "assets/animals/owl/asaAlta.png",
+    "frames": [
+      "assets/animals/owl/asaAlta.png",
+      "assets/animals/owl/asaMaisAlta.png",
+      "assets/animals/owl/asaMedia.png",
+      "assets/animals/owl/asaBaixa.png"
+    ],
+    "className": "owl",
+    "element": "air"
+  }
+]

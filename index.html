@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tamagotchi</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="screen-frame">
+      <div id="sky" class="sky"></div>
+      <div class="tamagochi-house">
+        <div class="egg-container">
+          <img id="egg" class="egg" src="" style="display: none;">
+        </div>
+        <img id="tamagochi" class="tamagochi" src="" alt="tamagochi" style="display: none;" />
+
+      </div>
+      <div class="scenario">
+        <img id="habitat" class="habitat" src="" alt=""/>
+      </div>
+
+      <div class="tamagochi-control">
+        <img id="center" class="paw-part center-paw" src="assets/control/centerPaw.png" alt="center paw" />
+        <img id="orange" class="paw-part orange-paw" src="assets/control/orangePaw.png" alt="orange paw" />
+        <img id="red" class="paw-part red-paw" src="assets/control/redPaw.png" alt="red paw" />
+        <img id="blue" class="paw-part blue-paw" src="assets/control/bluePaw.png" alt="blue paw" />
+        <img id="green" class="paw-part green-paw" src="assets/control/greenPaw.png" alt="green paw" />
+
+        <div class="music-control">
+          <img id="max-volume" class="max-volume" src="assets/control/volumeMax.png" alt="increase volume" />
+          <img id="min-volume" class="min-volume" src="assets/control/volumeMin.png" alt="lower volume" />
+        </div>
+        <div class="tamagochi-status">
+          <div class="status-bar">
+            <div class="food"></div>
+          </div>
+          <div class="status-bar">
+            <div class="life"></div>
+          </div>
+          <div class="status-bar">
+            <div class="sleep"></div>
+          </div>
+          <div class="status-bar">
+            <div class="play"></div>
+          </div>
+        </div>
+
+
+        <!-- aqui é o fechamento do tamagochi-control -->
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
